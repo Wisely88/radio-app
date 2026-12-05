@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T03:32:09+00:00",
+  "generatedAt": "2026-12-05T03:33:23+00:00",
   "sourceCount": 79,
-  "availableCount": 63,
+  "availableCount": 64,
   "sources": {
     "audiobook|alice-wonderland-cn": {
       "ok": true,
@@ -10,7 +10,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3702,
+      "latencyMs": 3258,
       "error": ""
     },
     "audiobook|andersen-fairy-tales-cn": {
@@ -20,7 +20,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 5269,
+      "latencyMs": 3750,
       "error": ""
     },
     "audiobook|brief-history-time-cn": {
@@ -30,7 +30,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 18854,
+      "latencyMs": 3312,
       "error": ""
     },
     "audiobook|cat-country-cn": {
@@ -40,18 +40,18 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 2952,
+      "latencyMs": 3518,
       "error": ""
     },
     "audiobook|dream-red-chamber": {
-      "ok": false,
+      "ok": true,
       "feedOk": true,
       "feedStatus": 200,
-      "audioOk": false,
+      "audioOk": true,
       "audioChecked": 2,
-      "audioPassed": 1,
-      "latencyMs": 38095,
-      "error": "URLError: <urlopen error _ssl.c:984: The handshake operation timed out>"
+      "audioPassed": 2,
+      "latencyMs": 4565,
+      "error": ""
     },
     "audiobook|europe-history-stories": {
       "ok": true,
@@ -60,7 +60,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3953,
+      "latencyMs": 3784,
       "error": ""
     },
     "audiobook|fifteen-strings-cn": {
@@ -70,18 +70,18 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3080,
+      "latencyMs": 3891,
       "error": ""
     },
     "audiobook|gadfly-cn": {
-      "ok": false,
+      "ok": true,
       "feedOk": true,
       "feedStatus": 200,
-      "audioOk": false,
+      "audioOk": true,
       "audioChecked": 2,
-      "audioPassed": 1,
-      "latencyMs": 34376,
-      "error": "URLError: <urlopen error _ssl.c:984: The handshake operation timed out>"
+      "audioPassed": 2,
+      "latencyMs": 4202,
+      "error": ""
     },
     "audiobook|general-history-china": {
       "ok": true,
@@ -90,7 +90,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3843,
+      "latencyMs": 2797,
       "error": ""
     },
     "audiobook|grimms-fairy-tales-cn": {
@@ -100,7 +100,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 20197,
+      "latencyMs": 3671,
       "error": ""
     },
     "audiobook|jane-eyre-cn": {
@@ -110,7 +110,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 46184,
+      "latencyMs": 4961,
       "error": ""
     },
     "audiobook|journey-west": {
@@ -120,7 +120,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 5449,
+      "latencyMs": 4464,
       "error": ""
     },
     "audiobook|librivox-14135": {
@@ -132,7 +132,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1474,
+      "latencyMs": 1233,
       "error": ""
     },
     "audiobook|librivox-15726": {
@@ -144,7 +144,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1300,
+      "latencyMs": 1376,
       "error": ""
     },
     "audiobook|librivox-1800": {
@@ -156,7 +156,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1136,
+      "latencyMs": 1187,
       "error": ""
     },
     "audiobook|librivox-1952": {
@@ -168,7 +168,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 828,
+      "latencyMs": 736,
       "error": ""
     },
     "audiobook|librivox-200": {
@@ -180,7 +180,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 449,
+      "latencyMs": 567,
       "error": ""
     },
     "audiobook|librivox-20249": {
@@ -192,7 +192,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1368,
+      "latencyMs": 1115,
       "error": ""
     },
     "audiobook|librivox-2291": {
@@ -204,7 +204,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1698,
+      "latencyMs": 2256,
       "error": ""
     },
     "audiobook|librivox-253": {
@@ -216,7 +216,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 856,
+      "latencyMs": 865,
       "error": ""
     },
     "audiobook|librivox-271": {
@@ -228,7 +228,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 490,
+      "latencyMs": 917,
       "error": ""
     },
     "audiobook|librivox-47": {
@@ -240,7 +240,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1331,
+      "latencyMs": 1009,
       "error": ""
     },
     "audiobook|librivox-56": {
@@ -252,7 +252,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 882,
+      "latencyMs": 656,
       "error": ""
     },
     "audiobook|librivox-59": {
@@ -264,7 +264,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1321,
+      "latencyMs": 1289,
       "error": ""
     },
     "audiobook|librivox-6026": {
@@ -276,7 +276,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 304,
+      "latencyMs": 283,
       "error": ""
     },
     "audiobook|librivox-6123": {
@@ -288,7 +288,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1023,
+      "latencyMs": 1021,
       "error": ""
     },
     "audiobook|librivox-6224": {
@@ -300,7 +300,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1249,
+      "latencyMs": 804,
       "error": ""
     },
     "audiobook|librivox-64": {
@@ -312,7 +312,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1603,
+      "latencyMs": 1035,
       "error": ""
     },
     "audiobook|librivox-65": {
@@ -324,7 +324,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1308,
+      "latencyMs": 4019,
       "error": ""
     },
     "audiobook|librivox-6940": {
@@ -336,7 +336,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1221,
+      "latencyMs": 1392,
       "error": ""
     },
     "audiobook|librivox-81": {
@@ -348,7 +348,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1890,
+      "latencyMs": 1094,
       "error": ""
     },
     "audiobook|librivox-83": {
@@ -360,7 +360,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1695,
+      "latencyMs": 974,
       "error": ""
     },
     "audiobook|librivox-86": {
@@ -372,7 +372,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1101,
+      "latencyMs": 508,
       "error": ""
     },
     "audiobook|librivox-871": {
@@ -384,7 +384,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1053,
+      "latencyMs": 839,
       "error": ""
     },
     "audiobook|librivox-90": {
@@ -396,7 +396,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1399,
+      "latencyMs": 1302,
       "error": ""
     },
     "audiobook|librivox-9414": {
@@ -408,7 +408,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1276,
+      "latencyMs": 977,
       "error": ""
     },
     "audiobook|librivox-977": {
@@ -420,7 +420,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 837,
+      "latencyMs": 997,
       "error": ""
     },
     "audiobook|little-prince-cn": {
@@ -430,7 +430,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3494,
+      "latencyMs": 3412,
       "error": ""
     },
     "audiobook|romance-three-kingdoms": {
@@ -440,7 +440,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 4779,
+      "latencyMs": 5063,
       "error": ""
     },
     "audiobook|thirty-nine-steps-cn": {
@@ -450,7 +450,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 4217,
+      "latencyMs": 4603,
       "error": ""
     },
     "audiobook|three-hundred-tang-poems-cn": {
@@ -460,7 +460,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 2696,
+      "latencyMs": 4109,
       "error": ""
     },
     "audiobook|twenty-thousand-leagues-cn": {
@@ -470,7 +470,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 20579,
+      "latencyMs": 4490,
       "error": ""
     },
     "audiobook|water-margin": {
@@ -480,7 +480,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 5293,
+      "latencyMs": 4567,
       "error": ""
     },
     "podcast|beyond-code": {
@@ -490,7 +490,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 538,
+      "latencyMs": 1208,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|beyond-football": {
@@ -500,7 +500,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 26217,
+      "latencyMs": 8621,
       "error": ""
     },
     "podcast|blackwater-park": {
@@ -510,7 +510,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 20901,
+      "latencyMs": 4761,
       "error": ""
     },
     "podcast|buheshiyi": {
@@ -520,7 +520,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 309,
+      "latencyMs": 1178,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|business-is-like-this": {
@@ -530,7 +530,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3854,
+      "latencyMs": 3894,
       "error": ""
     },
     "podcast|dive-in": {
@@ -540,18 +540,18 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 6233,
+      "latencyMs": 6695,
       "error": ""
     },
     "podcast|dscience": {
-      "ok": true,
-      "feedOk": true,
-      "feedStatus": 200,
-      "audioOk": true,
-      "audioChecked": 2,
-      "audioPassed": 2,
-      "latencyMs": 10805,
-      "error": ""
+      "ok": false,
+      "feedOk": false,
+      "feedStatus": 0,
+      "audioOk": false,
+      "audioChecked": 0,
+      "audioPassed": 0,
+      "latencyMs": 122339,
+      "error": "IncompleteRead: IncompleteRead(616302 bytes read, 336939 more expected)"
     },
     "podcast|fit4life": {
       "ok": true,
@@ -560,7 +560,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3535,
+      "latencyMs": 4193,
       "error": ""
     },
     "podcast|grand-tour": {
@@ -570,7 +570,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 5179,
+      "latencyMs": 4306,
       "error": ""
     },
     "podcast|half-latte": {
@@ -580,7 +580,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 7249,
+      "latencyMs": 5792,
       "error": ""
     },
     "podcast|huzuohuyou": {
@@ -590,7 +590,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 1542,
+      "latencyMs": 1295,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|keep-talking": {
@@ -600,7 +600,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 353,
+      "latencyMs": 599,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|legal-dolphin": {
@@ -610,18 +610,18 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 3411,
+      "latencyMs": 5074,
       "error": ""
     },
     "podcast|lets-talk": {
       "ok": false,
-      "feedOk": true,
-      "feedStatus": 200,
+      "feedOk": false,
+      "feedStatus": 0,
       "audioOk": false,
-      "audioChecked": 2,
-      "audioPassed": 1,
-      "latencyMs": 34715,
-      "error": "URLError: <urlopen error _ssl.c:984: The handshake operation timed out>"
+      "audioChecked": 0,
+      "audioPassed": 0,
+      "latencyMs": 15084,
+      "error": "TimeoutError: The read operation timed out"
     },
     "podcast|mianji": {
       "ok": false,
@@ -630,7 +630,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 311,
+      "latencyMs": 315,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|minjian-ghost-stories": {
@@ -640,7 +640,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 19616,
+      "latencyMs": 3850,
       "error": ""
     },
     "podcast|morning-coffee": {
@@ -650,7 +650,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 8067,
+      "latencyMs": 6187,
       "error": ""
     },
     "podcast|naive-not-naive": {
@@ -660,7 +660,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 371,
+      "latencyMs": 360,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|name-the-question": {
@@ -670,7 +670,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 309,
+      "latencyMs": 319,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|new-energy-car": {
@@ -680,7 +680,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 320,
+      "latencyMs": 599,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|random-books": {
@@ -690,7 +690,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 886,
+      "latencyMs": 902,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|ritanwuyu": {
@@ -700,7 +700,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 310,
+      "latencyMs": 965,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|self-evolution": {
@@ -710,7 +710,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 342,
+      "latencyMs": 358,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|shengdongjixi": {
@@ -720,7 +720,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1800,
+      "latencyMs": 1003,
       "error": ""
     },
     "podcast|steve-says": {
@@ -730,7 +730,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 307,
+      "latencyMs": 853,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|story-fm": {
@@ -740,7 +740,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 8317,
+      "latencyMs": 9746,
       "error": ""
     },
     "podcast|sv101": {
@@ -750,7 +750,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1057,
+      "latencyMs": 1310,
       "error": ""
     },
     "podcast|tech-stew": {
@@ -760,7 +760,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 6867,
+      "latencyMs": 5191,
       "error": ""
     },
     "podcast|the-magnus-archives": {
@@ -770,7 +770,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 2591,
+      "latencyMs": 1287,
       "error": ""
     },
     "podcast|uncanny": {
@@ -780,7 +780,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 6083,
+      "latencyMs": 5708,
       "error": ""
     },
     "podcast|vibration": {
@@ -790,7 +790,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 8391,
+      "latencyMs": 7308,
       "error": ""
     },
     "podcast|wenhuayouxian": {
@@ -800,7 +800,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 8315,
+      "latencyMs": 11631,
       "error": ""
     },
     "podcast|whats-next-tech": {
@@ -810,7 +810,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 1999,
+      "latencyMs": 2100,
       "error": ""
     },
     "podcast|yeelok-spirit-special": {
@@ -820,7 +820,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 6546,
+      "latencyMs": 5676,
       "error": ""
     },
     "podcast|youzhiyouxing": {
@@ -830,7 +830,7 @@
       "audioOk": false,
       "audioChecked": 0,
       "audioPassed": 0,
-      "latencyMs": 351,
+      "latencyMs": 876,
       "error": "XML parse: ParseError: syntax error: line 1, column 0"
     },
     "podcast|zonghengsihai": {
@@ -840,7 +840,7 @@
       "audioOk": true,
       "audioChecked": 2,
       "audioPassed": 2,
-      "latencyMs": 4250,
+      "latencyMs": 4909,
       "error": ""
     }
   }
