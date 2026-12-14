@@ -362,3 +362,9 @@ body.drive-mode .favorite-btn { width: 52px; height: 52px; font-size: 22px; }
   .mm-now-disc.playing { animation: none; }
 }
 }
+
+@layer overrides {
+  body[data-ui="tv"] .catalog-access { display: none; }
+  body.drive-mode .catalog-access,
+  body.drive-mode .catalog-categories { display: none; }
+}
