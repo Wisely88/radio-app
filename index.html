@@ -14,7 +14,9 @@
   <link rel="icon" href="assets/three-quarter-mark.svg?v=20260922-brand-2" type="image/svg+xml">
   <title>3/4梦想电台 · Wisely’s Dream FM</title>
   <style>
+    @layer base, layout, components, mobile, overrides;
 
+    @layer base {
     /* 3/4梦想电台 brand system */
     :root {
       --bg: #1A1A2E;
@@ -34,6 +36,12 @@
       --shadow: 0 20px 56px rgba(5, 5, 18, .34);
       --header-height: 72px;
       --player-height: 84px;
+      --z-base: 1;
+      --z-header: 40;
+      --z-player: 50;
+      --z-drawer: 60;
+      --z-modal: 70;
+      --z-toast: 80;
     }
 
     html {
@@ -42,7 +50,7 @@
     }
 
     body {
-      min-height: 100vh;
+      min-height: 100dvh;
       margin: 0;
       padding-bottom: calc(var(--player-height) + 26px);
       font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -1094,24 +1102,29 @@
       .drive-mode .channel { min-height: 104px; }
       .drive-mode .channel-info strong { overflow-wrap: normal; word-break: keep-all; }
     }
+    }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
   </style>
-  <link rel="stylesheet" href="styles/multimode.css?v=20260928-ipod-mobile-1">
-  <link rel="stylesheet" href="styles/mobile-tune.css?v=20260928-ipod-mobile-1">
-  <link rel="stylesheet" href="styles/mobile-player-controls.css?v=20260928-ipod-mobile-1">
-  <link rel="stylesheet" href="styles/product-polish.css?v=20260928-ipod-mobile-1">
-  <link rel="stylesheet" href="styles/play-queue.css?v=20260928-ipod-mobile-1">
-  <link rel="stylesheet" href="styles/home-modern.css?v=20260928-ipod-mobile-1">
-    <link rel="stylesheet" href="styles/ipod-mobile.css?v=20261031-mobile-layout-2">
+  <link rel="stylesheet" href="styles/multimode.css?v=20261214-layer-1">
+  <link rel="stylesheet" href="styles/mobile-tune.css?v=20261214-layer-1">
+  <link rel="stylesheet" href="styles/mobile-player-controls.css?v=20261214-layer-1">
+  <link rel="stylesheet" href="styles/product-polish.css?v=20261214-layer-1">
+  <link rel="stylesheet" href="styles/play-queue.css?v=20261214-layer-1">
+  <link rel="stylesheet" href="styles/home-modern.css?v=20261214-layer-1">
+  <link rel="stylesheet" href="styles/ipod-mobile.css?v=20261214-layer-1">
   <style>
-    /* P0-P3 优化新增样式 */
-    #vizCanvas { display: block; width: 100%; max-width: 340px; height: 64px; margin: 10px auto 0; border-radius: 8px; background: rgba(0,0,0,.25); }
-    #vizCanvas[hidden] { display: none; }
-    .quality-row[hidden] { display: none; }
+    @layer components {
+      /* P0-P3 优化新增样式 */
+      #vizCanvas { display: block; width: 100%; max-width: 340px; height: 64px; margin: 10px auto 0; border-radius: 8px; background: rgba(0,0,0,.25); }
+      #vizCanvas[hidden] { display: none; }
+      .quality-row[hidden] { display: none; }
+      .channels-panel,
+      .on-demand-panel { container-type: inline-size; }
+    }
   </style>
 </head>
 <body>

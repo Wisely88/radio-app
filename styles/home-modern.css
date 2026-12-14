@@ -1,3 +1,4 @@
+@layer components {
 /* Homepage visual layer: editorial type, asymmetric hero and restrained bento. */
 :root {
   --editorial-serif: Georgia, "Songti SC", "STSong", serif;
@@ -156,13 +157,13 @@ summary:focus-visible {
 
 @media (max-width: 520px) {
   body[data-ui="mobile"]:not(.drive-mode) .hero {
-    height: 320px !important;
-    min-height: 320px !important;
+    height: 320px;
+    min-height: 320px;
   }
   body[data-ui="mobile"]:not(.drive-mode) .hero-inner {
-    align-items: flex-start !important;
-    padding-top: 72px !important;
-    padding-bottom: 26px !important;
+    align-items: flex-start;
+    padding-top: 72px;
+    padding-bottom: 26px;
   }
   body[data-ui="mobile"]:not(.drive-mode) .hero-content { width: 78%; }
   .hero-aside { right: 12px; width: 92px; }
@@ -182,4 +183,5 @@ summary:focus-visible {
   .bento-brief:hover,
   .catalog-card:hover,
   .catalog-card:focus-visible { transform: none; }
+}
 }

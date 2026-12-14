@@ -1,3 +1,4 @@
+@layer components {
 /* Unified scene switcher for desktop / mobile / TV / drive */
 .mm-scene-switcher {
   position: fixed;
@@ -149,4 +150,5 @@ body.drive-mode .mm-scene-trigger {
     border-radius: 16px;
   }
   .mm-scene-menu button { min-height: 54px; }
+}
 }

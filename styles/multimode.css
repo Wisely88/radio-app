@@ -1,3 +1,4 @@
+@layer layout {
 /* 3/4 Dream FM multi-device shell — desktop / mobile / TV / drive */
 :root {
   --mm-rail-width: 188px;
@@ -219,7 +220,7 @@ body.multimode-ready { transition: padding .22s ease; }
   body[data-ui="desktop"] .hero-inner { width: auto; margin-left: 218px; margin-right: 326px; }
 }
 
-body[data-ui="desktop"].has-played .hero { height: 320px; min-height: 320px; transition: height .36s ease, min-height .36s ease; }
+body[data-ui="desktop"].has-played .hero { height: 320px; min-height: 320px; transition: opacity .22s cubic-bezier(0.16, 1, 0.3, 1); }
 body[data-ui="desktop"].has-played .hero h1 { font-size: 44px; }
 body[data-ui="desktop"].has-played .hero-note { display: none; }
 body[data-ui="desktop"].has-played .hero-actions { margin-top: 22px; }
@@ -278,7 +279,7 @@ body[data-ui="tv"] .sticky-player,
 body[data-ui="tv"] .search-wrap,
 body[data-ui="tv"] .player-options,
 body[data-ui="tv"] .shortcut-hint,
-body[data-ui="tv"] .catalog-access { display: none !important; }
+body[data-ui="tv"] .catalog-access { display: none; }
 body[data-ui="tv"] .experience { width: 92vw; padding: 132px 0 50px; }
 body[data-ui="tv"] .section-heading h2 { font-size: clamp(36px, 3vw, 56px); }
 body[data-ui="tv"] .section-heading > span { font-size: 18px; }
@@ -320,9 +321,9 @@ body[data-ui="tv"] .catalog-cover { width: 96px; height: 96px; }
 body[data-ui="tv"] button:focus-visible,
 body[data-ui="tv"] a:focus-visible,
 body[data-ui="tv"] select:focus-visible {
-  outline: 4px solid var(--accent) !important;
+  outline: 4px solid var(--accent);
   outline-offset: 4px;
-  box-shadow: 0 0 0 8px rgba(245,166,35,.16) !important;
+  box-shadow: 0 0 0 8px rgba(245,166,35,.16);
   transform: scale(1.035);
 }
 .mm-tv-exit {
@@ -349,7 +350,7 @@ body.drive-mode .health-badge,
 body.drive-mode .result-count,
 body.drive-mode .catalog-status,
 body.drive-mode .catalog-access,
-body.drive-mode .catalog-categories { display: none !important; }
+body.drive-mode .catalog-categories { display: none; }
 body.drive-mode .tab { min-height: 58px; font-size: 15px; }
 body.drive-mode .channel-info strong { font-size: 17px; }
 body.drive-mode .channel-row,
@@ -359,4 +360,5 @@ body.drive-mode .favorite-btn { width: 52px; height: 52px; font-size: 22px; }
 
 @media (prefers-reduced-motion: reduce) {
   .mm-now-disc.playing { animation: none; }
+}
 }

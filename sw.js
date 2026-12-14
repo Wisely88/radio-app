@@ -1,4 +1,4 @@
-const CACHE_NAME = "dreamfm-pages-shell-v9";
+const CACHE_NAME = "dreamfm-pages-shell-v10";
 const SHELL = [
   "./",
   "./index.html",
