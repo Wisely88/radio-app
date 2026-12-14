@@ -1,0 +1,15 @@
+# Local agent planning & scratch artifacts
+.plans/
+*.tmp
+*.bak
+*.bak_*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/

@@ -1,9 +1,10 @@
-const CACHE_NAME = "dreamfm-pages-shell-v8";
+const CACHE_NAME = "dreamfm-pages-shell-v9";
 const SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./assets/three-quarter-mark.svg",
+  "./assets/three-quarter-radio-hero.jpg",
   "./scripts/on-demand.js",
   "./scripts/on-demand-core.js",
   "./scripts/multimode.js",
@@ -26,7 +27,6 @@ const SHELL = [
 const DATA_FILES = [
   "/data/audiobooks.json",
   "/data/podcasts.json",
-  "/data/stations.json",
   "/audio-source-health.json",
   "/station-health.json",
   "/data/catalog-version.json"

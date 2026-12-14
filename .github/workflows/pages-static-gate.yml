@@ -1,0 +1,35 @@
+name: Pages static quality gate
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'audio-source-health.json'
+      - 'station-health.json'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-static-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Run static Pages contract gate
+        run: python3 scripts/check_pages_static.py
+      - name: Validate JavaScript syntax
+        run: |
+          node --check sw.js
+          for f in scripts/*.js; do
+            node --check "$f"
+          done
+      - name: Validate Python syntax
+        run: python3 -m py_compile scripts/*.py
