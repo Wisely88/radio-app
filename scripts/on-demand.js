@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const version = "20261214-obsidian-1";
+  const version = "20261214-obsidian-2";
   const MODE_SWITCH_KEY = "dreamfm-mode-switch-target-v1";
 
   // Capture scene selections before multimode.js handles the click. This lets the
@@ -52,6 +52,22 @@
       if ("scrollRestoration" in history) history.scrollRestoration = "auto";
     }, 420);
   }
+
+  // Mobile full-screen Now-Playing Sheet toggle (tapping bottom mini-player opens full console)
+  document.addEventListener("click", event => {
+    if (event.target.closest?.("#playerSheetCloseBtn")) {
+      document.body.classList.remove("player-sheet-open");
+      return;
+    }
+    if (event.target.closest?.(".dock-station")) {
+      document.body.classList.toggle("player-sheet-open");
+    }
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && document.body.classList.contains("player-sheet-open")) {
+      document.body.classList.remove("player-sheet-open");
+    }
+  });
 
   loadScript("scripts/on-demand-core.js")
     .then(() => loadScript("scripts/multimode.js"))
