@@ -116,11 +116,6 @@
   }
 
   function installSceneSwitcher() {
-    const css = document.createElement("link");
-    css.rel = "stylesheet";
-    css.href = "styles/mode-switch.css?v=20260916-scene-3";
-    document.head.appendChild(css);
-
     const scene = currentSceneMode();
     const switcher = document.createElement("div");
     const mobileOnly = autoMode === "mobile" && mode !== "tv";

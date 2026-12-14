@@ -1,4 +1,4 @@
-const CACHE_NAME = "dreamfm-pages-shell-v10";
+const CACHE_NAME = "dreamfm-pages-shell-v11";
 const SHELL = [
   "./",
   "./index.html",
@@ -11,14 +11,7 @@ const SHELL = [
   "./scripts/play-queue.js",
   "./scripts/scene-entry-fix.js",
   "./scripts/ipod-mobile.js",
-  "./styles/multimode.css",
-  "./styles/mobile-tune.css",
-  "./styles/mobile-player-controls.css",
-  "./styles/product-polish.css",
-  "./styles/play-queue.css",
-  "./styles/home-modern.css",
-  "./styles/ipod-mobile.css",
-  "./styles/mode-switch.css",
+  "./styles/obsidian-studio.css",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
   "./assets/icons/icon-180.png"

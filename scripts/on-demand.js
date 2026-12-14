@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const version = "20261031-mobile-layout-2";
+  const version = "20261214-obsidian-1";
   const MODE_SWITCH_KEY = "dreamfm-mode-switch-target-v1";
 
   // Capture scene selections before multimode.js handles the click. This lets the
@@ -17,19 +17,7 @@
   const switchedTo = sessionStorage.getItem(MODE_SWITCH_KEY);
   if (switchedTo && "scrollRestoration" in history) history.scrollRestoration = "manual";
 
-  function loadStyle(href) {
-    const style = document.createElement("link");
-    style.rel = "stylesheet";
-    style.href = `${href}?v=${version}`;
-    document.head.appendChild(style);
-  }
-
-  loadStyle("styles/multimode.css");
-  loadStyle("styles/mobile-tune.css");
-  loadStyle("styles/mobile-player-controls.css");
-  loadStyle("styles/product-polish.css");
-  loadStyle("styles/play-queue.css");
-  loadStyle("styles/ipod-mobile.css");
+  // Unified Obsidian Studio stylesheet is loaded statically via index.html.
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("./sw.js", { scope: "./" })
       .catch(error => console.warn("Dream FM offline shell unavailable", error));
