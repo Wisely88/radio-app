@@ -1,217 +1,9 @@
 {
-  "generatedAt": "2026-12-28T03:30:20+00:00",
+  "generatedAt": "2026-12-29T03:30:22+00:00",
   "stationCount": 68,
   "availableCount": 67,
   "stations": {
     "audio|上海|阿基米德故事会": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 655,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "audio|华语|德云社相声合集": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 517,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "audio|四川|成都故事广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 685,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "audio|山东|济南故事广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 742,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "audio|河北|河北故事广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 956,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "audio|河北|衡水交通评书广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 517,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|全国|CNR-5 中华之声": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 618,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|北京|北京文艺广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 643,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|国际|CRI HIT FM 88.7": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 524,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|安徽|安徽小说评书广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 586,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|广东|茂名综合广播 FM101.1": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 698,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|江苏省|江苏财经广播": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 519,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|淮安|淮安经济生活广播 FM105": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 535,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "general|湾区|CNR-7 华夏之声": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 781,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|上海|上海动感101": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 726,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|上海|上海经典947": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 601,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|上海|上海经典金曲 FM103.7": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 693,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|全国|CNR-3 音乐之声": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 544,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|北京|北京音乐广播 FM97.4": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 195,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|华语|CityFM 城市音乐台": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 714,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|华语|两广之声音乐台": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 562,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|南京|南京音乐广播 FM105.8": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 693,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|国际|Radio Paradise": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 160,
-      "error": "",
-      "bitrate": 320,
-      "codec": "aac"
-    },
-    "music|国际|华夏古典音乐": {
-      "ok": true,
-      "status": 200,
-      "latencyMs": 664,
-      "error": "",
-      "bitrate": 128,
-      "codec": "mp3"
-    },
-    "music|天津|天津音乐广播 FM99": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 692,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|常州|常州音乐广播 FM93.5": {
-      "ok": true,
-      "status": 206,
-      "latencyMs": 578,
-      "error": "",
-      "bitrate": null,
-      "codec": "hls"
-    },
-    "music|广东|广东音乐之声": {
       "ok": true,
       "status": 206,
       "latencyMs": 747,
@@ -219,10 +11,218 @@
       "bitrate": null,
       "codec": "hls"
     },
+    "audio|华语|德云社相声合集": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 702,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "audio|四川|成都故事广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 545,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "audio|山东|济南故事广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 544,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "audio|河北|河北故事广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 1281,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "audio|河北|衡水交通评书广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 757,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|全国|CNR-5 中华之声": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 774,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|北京|北京文艺广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 194,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|国际|CRI HIT FM 88.7": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 747,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|安徽|安徽小说评书广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 784,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|广东|茂名综合广播 FM101.1": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 753,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|江苏省|江苏财经广播": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 717,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|淮安|淮安经济生活广播 FM105": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 718,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "general|湾区|CNR-7 华夏之声": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 524,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|上海|上海动感101": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 605,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|上海|上海经典947": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 725,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|上海|上海经典金曲 FM103.7": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 517,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|全国|CNR-3 音乐之声": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 432,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|北京|北京音乐广播 FM97.4": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 192,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|华语|CityFM 城市音乐台": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 587,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|华语|两广之声音乐台": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 720,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|南京|南京音乐广播 FM105.8": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 541,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|国际|Radio Paradise": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 173,
+      "error": "",
+      "bitrate": 320,
+      "codec": "aac"
+    },
+    "music|国际|华夏古典音乐": {
+      "ok": true,
+      "status": 200,
+      "latencyMs": 791,
+      "error": "",
+      "bitrate": 128,
+      "codec": "mp3"
+    },
+    "music|天津|天津音乐广播 FM99": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 572,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|常州|常州音乐广播 FM93.5": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 724,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
+    "music|广东|广东音乐之声": {
+      "ok": true,
+      "status": 206,
+      "latencyMs": 550,
+      "error": "",
+      "bitrate": null,
+      "codec": "hls"
+    },
     "music|江苏|江苏经典流行音乐广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 600,
+      "latencyMs": 685,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -230,7 +230,7 @@
     "music|江苏|江苏音乐广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 731,
+      "latencyMs": 540,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -238,7 +238,7 @@
     "music|浙江|浙江音乐调频968": {
       "ok": true,
       "status": 206,
-      "latencyMs": 522,
+      "latencyMs": 705,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -246,7 +246,7 @@
     "music|深圳|深圳飞扬971": {
       "ok": true,
       "status": 206,
-      "latencyMs": 573,
+      "latencyMs": 692,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -254,7 +254,7 @@
     "news|上海|上海新闻广播 FM93.4": {
       "ok": true,
       "status": 206,
-      "latencyMs": 1997,
+      "latencyMs": 2405,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -262,7 +262,7 @@
     "news|上海|上海第一财经 FM90.9": {
       "ok": true,
       "status": 200,
-      "latencyMs": 11655,
+      "latencyMs": 4523,
       "error": "",
       "bitrate": null,
       "codec": "mp3"
@@ -270,7 +270,7 @@
     "news|全国|CNR-1 中国之声": {
       "ok": true,
       "status": 206,
-      "latencyMs": 2042,
+      "latencyMs": 2257,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -278,7 +278,7 @@
     "news|全国|CNR-2 经济之声": {
       "ok": true,
       "status": 206,
-      "latencyMs": 1600,
+      "latencyMs": 1606,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -286,7 +286,7 @@
     "news|全国|环球资讯广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 2363,
+      "latencyMs": 2159,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -294,23 +294,23 @@
     "news|北京|北京新闻广播 AM828": {
       "ok": true,
       "status": 206,
-      "latencyMs": 1532,
+      "latencyMs": 1383,
       "error": "",
       "bitrate": null,
       "codec": "hls"
     },
     "news|四川|四川新闻广播 FM106.1": {
-      "ok": true,
-      "status": 200,
-      "latencyMs": 3793,
-      "error": "",
+      "ok": false,
+      "status": 0,
+      "latencyMs": 15726,
+      "error": "URLError",
       "bitrate": null,
-      "codec": "mp3"
+      "codec": null
     },
     "news|国际|BBC World Service": {
       "ok": true,
       "status": 200,
-      "latencyMs": 2294,
+      "latencyMs": 1365,
       "error": "",
       "bitrate": 56,
       "codec": "mp3"
@@ -318,7 +318,7 @@
     "news|国际|CGTN Radio": {
       "ok": true,
       "status": 200,
-      "latencyMs": 41,
+      "latencyMs": 157,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -326,7 +326,7 @@
     "news|国际|REPLAY NEWS 中文": {
       "ok": true,
       "status": 206,
-      "latencyMs": 2106,
+      "latencyMs": 2180,
       "error": "",
       "bitrate": 128,
       "codec": "mp3"
@@ -334,7 +334,7 @@
     "news|国际|轻松调频 CRI EZFM": {
       "ok": true,
       "status": 200,
-      "latencyMs": 1296,
+      "latencyMs": 1811,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -342,7 +342,7 @@
     "news|常州|常州新闻广播 FM103.4": {
       "ok": true,
       "status": 206,
-      "latencyMs": 562,
+      "latencyMs": 755,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -350,7 +350,7 @@
     "news|广东|广东新闻广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 758,
+      "latencyMs": 619,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -358,7 +358,7 @@
     "news|广东|广东珠江经济台": {
       "ok": true,
       "status": 206,
-      "latencyMs": 537,
+      "latencyMs": 709,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -366,7 +366,7 @@
     "news|徐州|徐州新闻综合广播 FM93": {
       "ok": true,
       "status": 206,
-      "latencyMs": 706,
+      "latencyMs": 543,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -374,7 +374,7 @@
     "news|无锡|无锡新闻综合广播 FM93.7": {
       "ok": true,
       "status": 206,
-      "latencyMs": 551,
+      "latencyMs": 759,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -382,7 +382,7 @@
     "news|江苏省|江苏新闻广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 724,
+      "latencyMs": 576,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -390,7 +390,7 @@
     "news|江西|江西新闻广播 FM104.4": {
       "ok": true,
       "status": 206,
-      "latencyMs": 2539,
+      "latencyMs": 2686,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -398,7 +398,7 @@
     "news|苏州|苏州新闻广播 FM91.1": {
       "ok": true,
       "status": 206,
-      "latencyMs": 742,
+      "latencyMs": 542,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -406,7 +406,7 @@
     "news|镇江|镇江综合广播 FM104": {
       "ok": true,
       "status": 200,
-      "latencyMs": 9454,
+      "latencyMs": 14173,
       "error": "",
       "bitrate": null,
       "codec": "mp3"
@@ -414,7 +414,7 @@
     "traffic|上海|上海交通广播 FM105.7": {
       "ok": true,
       "status": 206,
-      "latencyMs": 880,
+      "latencyMs": 883,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -422,7 +422,7 @@
     "traffic|全国|中国交通广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 553,
+      "latencyMs": 309,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -430,7 +430,7 @@
     "traffic|北京|北京交通广播 FM103.9": {
       "ok": true,
       "status": 206,
-      "latencyMs": 1319,
+      "latencyMs": 1480,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -438,7 +438,7 @@
     "traffic|南通|南通交通广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 766,
+      "latencyMs": 1030,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -446,7 +446,7 @@
     "traffic|南通|南通私家车广播 FM106.1": {
       "ok": true,
       "status": 206,
-      "latencyMs": 539,
+      "latencyMs": 685,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -454,7 +454,7 @@
     "traffic|四川|四川交通广播 FM101.7": {
       "ok": true,
       "status": 206,
-      "latencyMs": 546,
+      "latencyMs": 739,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -462,7 +462,7 @@
     "traffic|安徽|安徽交通广播 FM90.8": {
       "ok": true,
       "status": 206,
-      "latencyMs": 733,
+      "latencyMs": 511,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -470,7 +470,7 @@
     "traffic|常州|常州交通广播": {
       "ok": true,
       "status": 206,
-      "latencyMs": 714,
+      "latencyMs": 550,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -478,23 +478,23 @@
     "traffic|广东|广东交通之声 FM105.2": {
       "ok": true,
       "status": 206,
-      "latencyMs": 758,
+      "latencyMs": 541,
       "error": "",
       "bitrate": null,
       "codec": "hls"
     },
     "traffic|扬州|扬州交通广播 FM103.5": {
-      "ok": false,
-      "status": 0,
-      "latencyMs": 12184,
-      "error": "URLError",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 8298,
+      "error": "",
       "bitrate": null,
-      "codec": null
+      "codec": "mp3"
     },
     "traffic|江苏省|江苏交通广播": {
       "ok": true,
       "status": 200,
-      "latencyMs": 12295,
+      "latencyMs": 6836,
       "error": "",
       "bitrate": null,
       "codec": "mp3"
@@ -502,7 +502,7 @@
     "traffic|淮安|淮安车生活广播 FM100.6": {
       "ok": true,
       "status": 206,
-      "latencyMs": 724,
+      "latencyMs": 584,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -510,7 +510,7 @@
     "traffic|深圳|深圳交通广播 FM106.2": {
       "ok": true,
       "status": 206,
-      "latencyMs": 594,
+      "latencyMs": 999,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -518,7 +518,7 @@
     "traffic|湖北|湖北楚天交通广播 FM92.7": {
       "ok": true,
       "status": 206,
-      "latencyMs": 1460,
+      "latencyMs": 2022,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -526,7 +526,7 @@
     "traffic|盐城|盐城交通广播 FM105.3": {
       "ok": true,
       "status": 206,
-      "latencyMs": 628,
+      "latencyMs": 690,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -534,7 +534,7 @@
     "traffic|连云港|连云港交通广播 FM92.7": {
       "ok": true,
       "status": 206,
-      "latencyMs": 708,
+      "latencyMs": 558,
       "error": "",
       "bitrate": null,
       "codec": "hls"
@@ -542,7 +542,7 @@
     "traffic|郑州|郑州交通广播 FM91.2": {
       "ok": true,
       "status": 206,
-      "latencyMs": 523,
+      "latencyMs": 707,
       "error": "",
       "bitrate": null,
       "codec": "hls"
